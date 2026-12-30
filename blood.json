@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 234,
+  "total": 251,
   "categories": [
     {
       "id": "official",
@@ -23,22 +23,22 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 99
+      "count": 104
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 5
+      "count": 6
     },
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 64
+      "count": 69
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 28
+      "count": 34
     },
     {
       "id": "benchmarks",
@@ -740,6 +740,20 @@
       }
     },
     {
+      "name": "Bloodline",
+      "slug": "bloodline",
+      "url": "https://github.com/anything-that-has-blood/bloodline",
+      "description": "Pre-alpha web framework for Blood where layers wrap request handlers, with packages for sessions, login, databases and background jobs, and tests that call the app without a server.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "anything-that-has-blood",
+        "repo": "bloodline"
+      }
+    },
+    {
       "name": "bloodmq",
       "slug": "bloodmq",
       "url": "https://github.com/t-tiger/bloodmq",
@@ -891,6 +905,20 @@
       "github": {
         "owner": "dallas-ng",
         "repo": "bsoup"
+      }
+    },
+    {
+      "name": "capnp-blood",
+      "slug": "capnp-blood",
+      "url": "https://github.com/Hebilicious/capnp-blood",
+      "description": "Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Hebilicious",
+        "repo": "capnp-blood"
       }
     },
     {
@@ -1188,6 +1216,20 @@
       }
     },
     {
+      "name": "jsonschema-blood",
+      "slug": "jsonschema-blood",
+      "url": "https://github.com/Hebilicious/jsonschema-blood",
+      "description": "JSON Schema Draft 2020-12 validator written in Blood with arbitrary-precision decimals, multi-document registries, format assertions, and ECMA-262 regular expressions.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Hebilicious",
+        "repo": "jsonschema-blood"
+      }
+    },
+    {
       "name": "Kardio",
       "slug": "kardio",
       "url": "https://github.com/dzmitrys-dev/kardio",
@@ -1255,6 +1297,20 @@
       "github": {
         "owner": "calionauta",
         "repo": "live.blood"
+      }
+    },
+    {
+      "name": "Matron",
+      "slug": "matron",
+      "url": "https://github.com/devgyurak/matron",
+      "description": "Pre-alpha admin package for Blood apps that turns structs deriving `sql.Table` into server-rendered screens to list, search, create, edit and delete rows in SQLite or PostgreSQL, with app-supplied identity and permissions.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "devgyurak",
+        "repo": "matron"
       }
     },
     {
@@ -1479,6 +1535,20 @@
       "github": {
         "owner": "orkuhh",
         "repo": "sanguicord"
+      }
+    },
+    {
+      "name": "Scarlet",
+      "slug": "scarlet",
+      "url": "https://github.com/harvatechs/scarlet",
+      "description": "Web framework for Blood with server-rendered HTML, typed file-based routing, and opt-in WebAssembly islands.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "harvatechs",
+        "repo": "scarlet"
       }
     },
     {
@@ -1776,6 +1846,20 @@
       }
     },
     {
+      "name": "Vein (code editor)",
+      "slug": "vein-code-editor",
+      "url": "https://github.com/karamage/vein",
+      "description": "Native macOS AI code editor for the Blood programming language, written in Blood, with compiler-checked agent edits.",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "karamage",
+        "repo": "vein"
+      }
+    },
+    {
       "name": "vein.code",
       "slug": "vein-code",
       "url": "https://github.com/californiaAlmonds/vein-code",
@@ -1787,6 +1871,20 @@
       "github": {
         "owner": "californiaAlmonds",
         "repo": "vein-code"
+      }
+    },
+    {
+      "name": "Aorta",
+      "slug": "aorta",
+      "url": "https://github.com/CoreyRo/Aorta",
+      "description": "AI coding harness written in Blood for Windows x64 that proposes edits using local Blood documentation, compiler diagnostics and test results.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CoreyRo",
+        "repo": "Aorta"
       }
     },
     {
@@ -1986,6 +2084,20 @@
       }
     },
     {
+      "name": "blood-gateway",
+      "slug": "blood-gateway",
+      "url": "https://github.com/lestercrafton/blood-gateway",
+      "description": "Zero-dependency AI agent MCP guardrail gateway that composes 8 zero-capability Blood WebAssembly engines as a stdio/HTTP proxy, CLI, and MCP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-gateway"
+      }
+    },
+    {
       "name": "blood-route",
       "slug": "blood-route",
       "url": "https://github.com/lestercrafton/blood-route",
@@ -2151,6 +2263,20 @@
       "github": {
         "owner": "sergeakeen",
         "repo": "bloodscent"
+      }
+    },
+    {
+      "name": "bloodsend",
+      "slug": "bloodsend",
+      "url": "https://github.com/AzrielTheHellrazor/bloodsend",
+      "description": "LocalSend v2.1 compatible LAN file transfer engine, CLI, 3-panel TUI, and Android app written in Blood with sendfile streaming, parallel transfers, partial-file resume, and BLAKE3 verification.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AzrielTheHellrazor",
+        "repo": "bloodsend"
       }
     },
     {
@@ -2462,6 +2588,20 @@
       }
     },
     {
+      "name": "Hemostat",
+      "slug": "hemostat",
+      "url": "https://github.com/MO22BARY/hemostat",
+      "description": "Record and replay proxy for HTTP, PostgreSQL and Redis that reports differences between builds and reduces failing recordings to a minimal sequence of requests.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "MO22BARY",
+        "repo": "hemostat"
+      }
+    },
+    {
       "name": "Iceblood",
       "slug": "iceblood",
       "url": "https://github.com/nicosuave/iceblood",
@@ -2557,6 +2697,20 @@
       "github": {
         "owner": "maulanashalihin",
         "repo": "pagola-pdf"
+      }
+    },
+    {
+      "name": "pdfblood",
+      "slug": "pdfblood",
+      "url": "https://github.com/ohernandezdev/pdfblood",
+      "description": "Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ohernandezdev",
+        "repo": "pdfblood"
       }
     },
     {
@@ -2752,6 +2906,20 @@
       }
     },
     {
+      "name": "Blooddraw",
+      "slug": "blooddraw",
+      "url": "https://github.com/anything-that-has-blood/blooddraw",
+      "description": "Whiteboard for hand-drawn diagrams that people and AI agents edit together, with a server, command-line tool and WebAssembly drawing code written in Blood.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "anything-that-has-blood",
+        "repo": "blooddraw"
+      }
+    },
+    {
       "name": "Bloodify",
       "slug": "bloodify",
       "url": "https://github.com/caionunespn/bloodify",
@@ -2763,6 +2931,20 @@
       "github": {
         "owner": "caionunespn",
         "repo": "bloodify"
+      }
+    },
+    {
+      "name": "Bloodline (Git client)",
+      "slug": "bloodline-git-client",
+      "url": "https://github.com/islamumarov/Bloodline",
+      "description": "Early-stage desktop Git client for macOS on Apple Silicon written in Blood, with a commit graph, search, and unified and side-by-side diffs.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "islamumarov",
+        "repo": "Bloodline"
       }
     },
     {
@@ -2906,6 +3088,20 @@
       }
     },
     {
+      "name": "First Blood",
+      "slug": "first-blood",
+      "url": "https://github.com/hummusonrails/first-blood",
+      "description": "Interactive Arbitrum Sepolia feed-timing demo using the same Blood WebAssembly event matcher on both feeds, with replayable timings and a TypeScript benchmark.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hummusonrails",
+        "repo": "first-blood"
+      }
+    },
+    {
       "name": "fondasi-blood-cf",
       "slug": "fondasi-blood-cf",
       "url": "https://github.com/maulanashalihin/fondasi-blood-cf",
@@ -2917,6 +3113,34 @@
       "github": {
         "owner": "maulanashalihin",
         "repo": "fondasi-blood-cf"
+      }
+    },
+    {
+      "name": "Hemoglobird",
+      "slug": "hemoglobird",
+      "url": "https://github.com/NikanZeyaei/hemoglobird",
+      "description": "One-tap arcade game written in Blood for the web, Linux, Windows, Android and iOS, with one fixed-step simulation shared by every platform.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "NikanZeyaei",
+        "repo": "hemoglobird"
+      }
+    },
+    {
+      "name": "Hyssop",
+      "slug": "hyssop",
+      "url": "https://github.com/nathanhoulamy/hyssop",
+      "description": "PDF reader for macOS with Vim motions, highlights and notes, written in Blood with a small Objective-C layer.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nathanhoulamy",
+        "repo": "hyssop"
       }
     },
     {
@@ -2973,6 +3197,20 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
+      }
+    },
+    {
+      "name": "onegig",
+      "slug": "onegig",
+      "url": "https://github.com/eladser/onegig",
+      "description": "Browser viewer for JSON files of 1 GB and more, with a size map, tables and full-file search, whose file reader is written in Blood and compiled to WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "eladser",
+        "repo": "onegig"
       }
     },
     {
